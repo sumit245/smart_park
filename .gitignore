@@ -1,42 +1,200 @@
-# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+# ─────────────────────────────────────────────
+# AI Agent & Coding Assistant Files
+# ─────────────────────────────────────────────
+# Claude / Anthropic
+CLAUDE.md
+claude.md
+.claude/
+.claude
 
-# dependencies
+# Cursor / Windsurf / Copilot agent files
+AGENTS.md
+agents.md
+.agents/
+.agentignore
+
+# Google Gemini / Antigravity
+.gemini/
+gemini.md
+
+# Aider
+.aider*
+.aiderignore
+
+# Continue.dev
+.continue/
+
+# Generic agent/assistant scratch files
+.ai/
+.assistant/
+.copilot/
+*.prompt.md
+
+# ─────────────────────────────────────────────
+# Secrets & Credentials
+# ─────────────────────────────────────────────
+# Environment files
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+
+# Private keys & certificates
+*.pem
+*.p12
+*.p8
+*.key
+*.keystore
+*.jks
+*.pfx
+*.crt
+*.cer
+*.mobileprovision
+google-services.json
+GoogleService-Info.plist
+
+# Cloud provider credentials
+.aws/
+.azure/
+.gcloud/
+credentials.json
+service-account*.json
+*-credentials.json
+*-service-account.json
+
+# API keys / tokens (common patterns)
+secrets.json
+secrets.yml
+secrets.yaml
+*.secrets
+auth.json
+token.json
+
+# Supabase local config with sensitive data
+supabase/.env
+supabase/config.toml.local
+
+# ─────────────────────────────────────────────
+# Dependencies
+# ─────────────────────────────────────────────
 node_modules/
+.pnp
+.pnp.js
 
-# Expo
+# ─────────────────────────────────────────────
+# Expo & React Native
+# ─────────────────────────────────────────────
 .expo/
+.expo-shared/
 dist/
 web-build/
 expo-env.d.ts
 
-# Native
-.kotlin/
-*.orig.*
-*.jks
-*.p8
-*.p12
-*.key
-*.mobileprovision
-
-# Metro
+# Metro bundler
 .metro-health-check*
+.metro-symbolicate-*
 
-# debug
+# ─────────────────────────────────────────────
+# Generated Native Folders (EAS managed)
+# ─────────────────────────────────────────────
+/ios/
+/android/
+.kotlin/
+
+# Native build artifacts
+*.orig.*
+*.hbc
+*.apk
+*.ipa
+*.aab
+
+# iOS
+ios/Pods/
+ios/*.xcarchive
+ios/DerivedData/
+ios/build/
+
+# Android
+android/build/
+android/app/build/
+android/.gradle/
+
+# ─────────────────────────────────────────────
+# Build & Output
+# ─────────────────────────────────────────────
+build/
+dist/
+out/
+.next/
+.nuxt/
+.output/
+*.tsbuildinfo
+
+# ─────────────────────────────────────────────
+# Logs & Debug
+# ─────────────────────────────────────────────
+logs/
+*.log
 npm-debug.*
 yarn-debug.*
 yarn-error.*
+.pnpm-debug.log*
 
+# ─────────────────────────────────────────────
+# Testing & Coverage
+# ─────────────────────────────────────────────
+coverage/
+.nyc_output/
+*.lcov
+
+# ─────────────────────────────────────────────
+# Editor & IDE
+# ─────────────────────────────────────────────
+# VS Code
+.vscode/
+!.vscode/extensions.json
+!.vscode/launch.json.example
+
+# JetBrains
+.idea/
+*.iml
+*.iws
+
+# Vim / Emacs
+*.swp
+*.swo
+*~
+\#*\#
+.\#*
+
+# ─────────────────────────────────────────────
 # macOS
+# ─────────────────────────────────────────────
 .DS_Store
-*.pem
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
 
-# local env files
-.env
-.env*.local
+# ─────────────────────────────────────────────
+# Windows
+# ─────────────────────────────────────────────
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
 
-# typescript
+# ─────────────────────────────────────────────
+# TypeScript
+# ─────────────────────────────────────────────
 *.tsbuildinfo
 
-# generated native folders
-/ios
-/android
+# ─────────────────────────────────────────────
+# Misc
+# ─────────────────────────────────────────────
+*.tmp
+*.temp
+.cache/
+.turbo/
