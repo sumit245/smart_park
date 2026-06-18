@@ -39,7 +39,7 @@ export function Carpools() {
       if (filter !== 'all') query = query.eq('status', filter);
 
       const { data } = await query;
-      if (data) setTrips(data as TripRow[]);
+      if (data) setTrips(data as unknown as TripRow[]);
       setLoading(false);
     }
     fetchTrips();

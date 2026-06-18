@@ -1,5 +1,5 @@
 import {
-  BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer, Cell,
+  BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer,
 } from 'recharts';
 import type { ZoneOccupancy } from '../hooks/useRealtimeOccupancy';
 
@@ -24,7 +24,7 @@ export function OccupancyHeatmap({ zones }: OccupancyHeatmapProps) {
           <XAxis dataKey="name" tick={{ fontSize: 13, fontWeight: 700 }} />
           <YAxis tick={{ fontSize: 12 }} />
           <Tooltip
-            formatter={(value: number, name: string) => [`${value} spaces`, name]}
+            formatter={(value, name) => [`${value} spaces`, name]}
             labelFormatter={(label, payload) => (payload?.[0] as any)?.payload?.fullName ?? label}
           />
           <Legend />

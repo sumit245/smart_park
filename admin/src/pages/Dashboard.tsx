@@ -14,7 +14,7 @@ interface DashboardStats {
 }
 
 export function Dashboard() {
-  const { spaces, byZone, totalSpaces, totalAvailable, totalOccupied, loading } = useRealtimeOccupancy();
+  const { spaces, byZone, totalSpaces, totalOccupied, loading } = useRealtimeOccupancy();
   const [stats, setStats] = useState<DashboardStats>({ totalUsers: 0, activeTrips: 0, todayReservations: 0 });
 
   useEffect(() => {
